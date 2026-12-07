@@ -11,7 +11,7 @@ author_profile: false
 
 O <strong><span style="color:#0070C0">La</span>boratório de Pes<span style="color:#0070C0">qu</span>isa em <span style="color:#0070C0">A</span>nálise de <span style="color:#0070C0">Ali</span>mentos</strong> <strong>(<span style="color:#0070C0">LAQUALI</span>)</strong> está vinculado ao Departamento de Ciência dos Alimentos da Escola de Ciências Agrárias da [Universidade Federal de Lavras (UFLA)](https://ufla.br/), Brasil.
 
-O laboratório está vinculado ao Grupo de Pesquisa em Ciências Analíticas Aplicadas a Produtos Agroalimentares e é liderado pelo [Prof. Cleiton Nunes](https://sciprofiles.com/profile/2973549).
+O laboratório está vinculado ao Grupo de Pesquisa em Ciências Analíticas Aplicadas a Produtos Agroalimentares e é liderado pelo [Prof. Cleiton Nunes](https://orcid.org/0000-0002-5147-7357).
 
 O LAQUALI concentra-se no desenvolvimento e na aplicação de métodos analíticos inovadores para a caracterização, avaliação da qualidade, autenticidade e segurança de alimentos, bebidas e produtos agrícolas.
 
